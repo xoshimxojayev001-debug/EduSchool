@@ -100,7 +100,7 @@ Har qism uchun: **Hook**, **Sahnalar** (umumiy uslub + qahramonlar tavsifiga qo'
 
 **7-qism. Amir Temur — buyuk sarkarda va quruvchi**
 - Hook: "Uning shiori bugun ham dolzarb: 'Kuch — adolatda!'"
-- Sahnalar: `Samarkand Registan being built, 14th century` → `Amir Timur on horseback overlooking the city` → `modern Samarkand drone view at golden hour`
+- Sahnalar: `Bibi-Khanym mosque in Samarkand being built, late 14th century, workers and blue domes` → `Amir Timur on horseback overlooking the city` → `Ak-Saray palace ruins in Shahrisabz, then modern Samarkand drone view at golden hour`
 - Fakt: Temur Samarqandni dunyoning eng go'zal shaharlaridan biriga aylantirgan.
 - Savol: "Temuriylar davridagi qaysi obidani ko'rgansiz?"
 
