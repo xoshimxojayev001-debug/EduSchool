@@ -389,9 +389,9 @@ Har qism uchun: **Hook**, **Sahnalar** (umumiy uslub + qahramonlar tavsifiga qo'
 📌 Saqlab qo'ying, do'stingizga yuboring!
 ➡️ Keyingi qism: {keyingi mavzu}
 
-#EduSchool #ZukkoVaAli #bilim #ilm #oquvchi #maktab #qiziqarlifaktlar
-#ozbekiston #uzbekistan #toshkent #ai #aivideo #reels #taʼlim
+#ZukkoVaAli #EduSchool #mavzu1 #mavzu2 #mavzu3
 ```
+> Instagram bir postga ko'pi bilan 5 ta heshteg qo'yishga ruxsat beradi. 50 qismning tayyor matnlari — `post-matnlari.md` faylida.
 
 **Hisobni o'stirish bo'yicha maslahatlar:**
 1. **Bio:** "🎓 EduSchool | Har kuni 1 daqiqada yangi bilim 🤖 Zukko va Ali sarguzashtlari — 50 qism".
